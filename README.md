@@ -601,3 +601,7 @@ Bu proje **MIT Lisansı** altında açık kaynaklı olarak yayımlanmıştır.
 <div align="center">
   <b>🍁 ODTÜ Bozkırında Yakılan Meşale Asla Sönmez! 🍁</b>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
